@@ -1,7 +1,7 @@
 <!-- Independent developer profile theme -->
 <div align="center">
 
-<img src="assets-purple/hero.svg" alt="Murat Mehmeti / infinite667 — Cybersecurity, PowerShell, IT Support" width="100%"/>
+<img src="assets-purple/hero.svg" alt="Murat Mehmeti / infinite667 — Cybersecurity enthusiast" width="100%"/>
 
 <img src="assets-purple/stats.svg" alt="16 public repositories, 6 featured projects, 6 repository links, 122 past-year contributions (25 Nov 2026 snapshot)" width="100%"/>
 

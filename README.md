@@ -9,7 +9,7 @@ I build and document security research, Windows tools and game projects. This pr
 
 ## Languages I build with
 
-<img src="assets/languages.svg" alt="Primary languages across 13 of 19 public project repositories; 6 unclassified, documentation, profile or binary repositories excluded." width="100%"/>
+<img src="assets/languages.svg" alt="Primary languages across 14 of 19 public project repositories; 5 unclassified, documentation, profile or binary repositories excluded." width="100%"/>
 
 One primary coding language per project repository. Documentation, configuration profiles and unpublished binaries are shown by type on their cards and omitted from the graph.
 
@@ -38,7 +38,7 @@ One primary coding language per project repository. Documentation, configuration
 <a href="https://github.com/infinite667/Darkus-Hack"><img src="assets/repos/darkus-hack.svg" alt="Darkus-Hack — A Read Only Kernel Driver cheat for Rob Run. Not specified" width="49%"/></a>
 <a href="https://github.com/infinite667/Helios-CS2"><img src="assets/repos/helios-cs2.svg" alt="Helios-CS2 — A CS2 cheat including its loader ( still work in progress ) - Detected so far. C#" width="49%"/></a>
 <a href="https://github.com/infinite667/SinSquad-CS1.6"><img src="assets/repos/sinsquad-cs1.6.svg" alt="SinSquad-CS1.6 — Cheat for CS 1.6 - Game Version 4554. C++" width="49%"/></a>
-<a href="https://github.com/infinite667/Darkus-CS1.6"><img src="assets/repos/darkus-cs1.6.svg" alt="Darkus-CS1.6 — Cheat for CS 1.6 - NONSteam / Steam - Undetected so far. Compiled DLL (source unavailable)" width="49%"/></a>
+<a href="https://github.com/infinite667/Darkus-CS1.6"><img src="assets/repos/darkus-cs1.6.svg" alt="Darkus-CS1.6 — Cheat for CS 1.6 - NONSteam / Steam - Undetected so far. Compiled DLL (C++)" width="49%"/></a>
 </div>
 
 ## Windows & system tools

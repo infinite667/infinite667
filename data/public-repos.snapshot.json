@@ -1,0 +1,20 @@
+[
+  {"name":"Helios-CS2","description":"A CS2 project with a loader; work in progress.","language":"C#","updated_at":"2026-12-04T01:31:00Z"},
+  {"name":"infinite667","description":"GitHub profile README","language":null,"updated_at":"2026-11-29T09:49:00Z"},
+  {"name":"SinSquad-CS1.6","description":"Counter-Strike 1.6 game project.","language":"C++","updated_at":"2026-11-29T01:04:00Z"},
+  {"name":"Notepad-RCE-via-Command-Injection","description":"Windows Notepad command injection research.","language":null,"updated_at":"2026-11-25T13:37:00Z"},
+  {"name":"Darkus-CS1.6","description":"Counter-Strike 1.6 game project.","language":"Other","updated_at":"2026-11-25T13:25:00Z"},
+  {"name":"DarkusSurf","description":"Tor connection management and network privacy tooling.","language":"Go","updated_at":"2026-11-25T00:52:00Z"},
+  {"name":"win-amd-tweaks","description":"AMD tweaks for high performance.","language":"Batchfile","updated_at":"2026-11-15T11:01:00Z"},
+  {"name":"quietOS","description":"The quieter we become, the more we perform.","language":"Python","updated_at":"2026-10-30T19:47:00Z"},
+  {"name":"PhantomMSI","description":"Research on malware delivery via obfuscated CMD scripts.","language":null,"updated_at":"2026-10-11T19:18:00Z"},
+  {"name":"win-TakeOwnership","description":"PowerShell script to add or remove Take Ownership.","language":"PowerShell","updated_at":"2026-09-29T08:28:00Z"},
+  {"name":"ConPty-Shell-One-Liner","description":"Windows ConPty shell research.","language":null,"updated_at":"2026-07-30T21:49:00Z"},
+  {"name":"Rogue-Cat","description":"Python Windows reverse shell research.","language":"Python","updated_at":"2026-07-30T21:32:00Z"},
+  {"name":"win-power-tweaks","description":"Windows power tweaks.","language":null,"updated_at":"2026-07-05T14:19:00Z"},
+  {"name":"Sinfi","description":"Wi-Fi auditing toolkit for Linux.","language":"Shell","updated_at":"2026-06-15T13:38:00Z"},
+  {"name":"RedEyeMap","description":"Interactive extension and wrapper for Nmap.","language":"Shell","updated_at":"2026-06-15T13:37:00Z"},
+  {"name":"ThreatScope","description":"Base code for the ThreatScope project.","language":"TypeScript","updated_at":"2026-06-15T13:22:00Z"},
+  {"name":"Prishtina-NNUE-Traffic","description":"Python project.","language":"Python","updated_at":"2026-01-08T08:39:00Z"},
+  {"name":"win-nvidia-tweaks","description":"NVIDIA tweaks for Windows.","language":null,"updated_at":"2026-01-01T09:55:00Z"}
+]

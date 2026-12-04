@@ -1,0 +1,14 @@
+{
+  "background": "#07050b",
+  "panel": "#100b17",
+  "track": "#251b31",
+  "text": "#f8f6ff",
+  "muted": "#c7c0d2",
+  "border": "#ece7f5",
+  "colors": ["#a765ff", "#d0a8ff", "#8050d8", "#ece3ff"],
+  "security": "#a765ff",
+  "games": "#c092ff",
+  "systems": "#8b65d7",
+  "aiJailbreaks": "#d0a8ff",
+  "other": "#b2a2c6"
+}

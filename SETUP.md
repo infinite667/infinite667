@@ -1,19 +1,33 @@
-# Set up the graphite and orange profile README
+# Publish and maintain the purple profile README
 
-This is an alternate color treatment inspired by PROJECT Renekton's dark armor and orange energy. The graphics are original interface artwork and contain no League of Legends character art. Compare `preview.html` with the first design before choosing which package to publish.
+This folder replaces the root of the `infinite667/infinite667` profile repository. The README and `preview.html` use the **same generated SVG project cards**, so their project sections match closely. GitHub still controls page width, spacing, and outer typography.
 
-This folder is a replacement for the root of the `infinite667/infinite667` profile repository. `preview.html` is a local visual concept preview; GitHub renders `README.md` with its own typography and table styling.
+## Publish
 
-1. Review `README.md` and open `preview.html` locally to check the design.
-2. Copy `README.md`, `assets/`, `data/`, `scripts/`, and `.github/` into the root of `infinite667/infinite667`. Commit and push them to its default branch.
-3. In that repository, open **Actions → Refresh profile README → Run workflow** once. The workflow then refreshes daily at 05:17 UTC. GitHub can delay scheduled runs.
+1. Review `preview.html` locally.
+2. Copy `README.md`, `SETUP.md`, `assets/`, `data/`, `scripts/`, and `.github/` into the root of `infinite667/infinite667`. Commit and push them to its default branch.
+3. In that repository, open **Actions → Refresh profile README → Run workflow**. The workflow will then run daily at 05:17 UTC. GitHub may delay scheduled jobs.
 
-The action reads GitHub's public repository API, updates the public and project counts, groups all public non-profile repositories, and refreshes descriptions, languages, order, and the language chart. It commits only when the generated README, preview, or chart changes. It needs the repository's `GITHUB_TOKEN` to have **Contents: read and write** permission. If the workflow cannot push, check **Settings → Actions → General → Workflow permissions** and branch protection rules.
+The workflow uses GitHub's public repository API and commits changes to the README, preview, language chart, and project card SVGs. It needs **Contents: read and write** workflow permission. If it cannot push, check **Settings → Actions → General → Workflow permissions** and any branch protection rules. A new repository appears after the next scheduled run, or after you manually run the workflow.
 
-Known projects are assigned to tracks in `scripts/update-readme.mjs`; new repositories are grouped from their name, description, and topics. Add accurate GitHub descriptions and topics to make new projects display well. Private repositories are excluded. The `data/public-repos.snapshot.json` file is only the offline snapshot used to produce this preview.
+## Choose where a repository appears
 
-The AI Jailbreaks section appears above Other work. It stays empty until a public repository has a matching name, description, or topic such as `jailbreak` or `prompt-injection`, or you add its exact name to the `aiJailbreaks` set in the script.
+On the new or existing GitHub repository page, click the gear icon beside **About**, add **one** of these Topics, and save:
 
-The language chart counts one primary coding language per public project repository. GitHub's language is used when available. The `scripts/language-chart.mjs` file supplies checked labels for repositories GitHub leaves unclassified: PowerShell for the ConPty one-liner and Batchfile for the PhantomMSI CMD command. Documentation, configuration profiles and the compiled DLL without published source are labeled by type in the tables and omitted from coding-language totals. Update these overrides if those repositories gain source files.
+| Topic | README section |
+| --- | --- |
+| `profile-ai-jailbreak` | AI Jailbreaks |
+| `profile-game` | Game projects |
+| `profile-security` | Security research |
+| `profile-system` | Windows & system tools |
+| `profile-other` | Other work |
 
-To regenerate the supplied offline preview, run `node scripts/update-readme.mjs --snapshot`. To refresh from GitHub immediately, run `node scripts/update-readme.mjs` in an environment with network access.
+The profile topic takes priority over the script's existing name assignments and keyword guesses. Add only one `profile-*` topic per repository. If there is no profile topic, known repos keep their current section; new repos are placed from their name, description, and ordinary topics. Anything unmatched goes to **Other work**. You can therefore move an existing repo by adding a profile topic without editing this package.
+
+The AI Jailbreaks section is empty in the supplied snapshot. For example, after creating a public repository for that work, add `profile-ai-jailbreak`, then run the workflow. The project card will be generated and linked automatically. Add a clear repository description so the card has useful text.
+
+## Language labels
+
+The chart counts one primary coding language per public project repo. It uses GitHub's language when available. `scripts/language-chart.mjs` supplies checked labels for repos GitHub leaves unclassified: PowerShell for the ConPty one-liner and Batchfile for PhantomMSI's CMD command. Documentation, configuration profiles, and the compiled DLL without published source are labeled by type on their cards and omitted from the coding-language chart. Update these overrides if those repos gain source files.
+
+Private repos do not appear. The `data/public-repos.snapshot.json` file is only for regenerating this offline preview. Run `node scripts/update-readme.mjs --snapshot` to regenerate it. Run `node scripts/update-readme.mjs` with network access to refresh from GitHub immediately.

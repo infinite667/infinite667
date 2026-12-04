@@ -1,6 +1,7 @@
 [
   {"name":"Helios-CS2","description":"A CS2 project with a loader; work in progress.","language":"C#","updated_at":"2026-12-04T01:31:00Z"},
-  {"name":"infinite667","description":"GitHub profile README","language":null,"updated_at":"2026-11-29T09:49:00Z"},
+  {"name":"infinite667","description":"GitHub profile README","language":null,"updated_at":"2026-12-04T17:39:00Z"},
+  {"name":"FreeBuff-JB","description":"AGENTS.md persona and response-format prompt package for Freebuff.","language":null,"topics":["profile-ai-jailbreak"],"updated_at":"2026-12-04T16:56:00Z"},
   {"name":"SinSquad-CS1.6","description":"Counter-Strike 1.6 game project.","language":"C++","updated_at":"2026-11-29T01:04:00Z"},
   {"name":"Notepad-RCE-via-Command-Injection","description":"Windows Notepad command injection research.","language":null,"updated_at":"2026-11-25T13:37:00Z"},
   {"name":"Darkus-CS1.6","description":"Counter-Strike 1.6 game project.","language":"Other","updated_at":"2026-11-25T13:25:00Z"},

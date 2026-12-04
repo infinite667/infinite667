@@ -1,12 +1,13 @@
 const overrides = new Map([
   ['ConPty-Shell-One-Liner', 'PowerShell'],
   ['PhantomMSI', 'Batchfile'],
+  ['FreeBuff-JB', 'Prompt package (AGENTS.md)'],
   ['Notepad-RCE-via-Command-Injection', 'Documentation'],
   ['win-power-tweaks', 'Power plan (.pow)'],
   ['win-nvidia-tweaks', 'NVIDIA profile (.nip)'],
   ['Darkus-CS1.6', 'Compiled DLL (source unavailable)']
 ]);
-const nonCodeLabels = new Set(['Documentation', 'Power plan (.pow)', 'NVIDIA profile (.nip)', 'Compiled DLL (source unavailable)', 'Unclassified', 'Not specified']);
+const nonCodeLabels = new Set(['Documentation', 'Prompt package (AGENTS.md)', 'Power plan (.pow)', 'NVIDIA profile (.nip)', 'Compiled DLL (source unavailable)', 'Unclassified', 'Not specified']);
 const xml = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
 export function effectiveLanguage(repo) {

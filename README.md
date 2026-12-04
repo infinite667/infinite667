@@ -5,7 +5,7 @@
   <p><a href="#languages-i-build-with">Languages</a> · <a href="#security-research">Security</a> · <a href="#game-projects">Games</a> · <a href="#windows--system-tools">System tools</a> · <a href="#ai-jailbreaks">AI Jailbreaks</a> · <a href="#other-work">Other work</a> · <a href="https://github.com/infinite667?tab=repositories">All repositories</a></p>
 </div>
 
-I build and document security research, Windows tools and game projects. This profile maps my public work and refreshes daily from GitHub.
+I build and document security research, Windows tools and game projects just for the fun of it
 
 ## Languages I build with
 
